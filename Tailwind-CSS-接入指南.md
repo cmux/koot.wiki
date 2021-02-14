@@ -1,0 +1,61 @@
+官方指南 (英文): https://tailwindcss.com/docs/installation
+
+## Koot.js >= 15
+
+1. 安装依赖
+
+```bash
+> yarn add -D tailwindcss
+```
+
+2. 修改 _PostCSS_ 配置文件 (`/postcss.config.js`)，在 `plugins` 下添加 `tailwindcss: {},`，完整结构如下
+
+```javascript
+// postcss.config.js
+module.exports = {
+    plugins: {
+        tailwindcss: {},
+        autoprefixer: {},
+        cssnano: {
+            // ...
+        },
+    }
+}
+```
+
+3. 运行如下命令，按指引进行操作
+
+```bash
+> npx tailwindcss init
+```
+
+4. 在项目根层组件 (用新模板创建的项目通常为 `/src/views/app.jsx`) 的文件顶部添加如下代码
+
+```jsx
+// src/views/app.jsx
+import "tailwindcss/tailwind.css";
+```
+
+5. 修改 _Tailwind CSS_ 配置文件 (`/tailwind.config.js`)，在 `purge` 数组中添加内容，结果如下
+
+```javascript
+// tailwind.config.js
+module.exports = {
+    // ...
+    purge: [
+        './src/**/*.jsx',
+        './src/**/*.tsx',
+        './src/**/*.html',
+        './src/**/*.ejs',
+    ],
+    // ...
+}
+```
+
+6. 根据项目需求修改 _Tailwind CSS_ 配置文件 (`/tailwind.config.js`)，请查阅[官方配置文档](https://tailwindcss.com/docs/configuration)
+
+完成！
+
+## Koot.js < 15
+
+_待编写_
