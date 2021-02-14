@@ -1,11 +1,14 @@
 官方指南 (英文): https://tailwindcss.com/docs/installation
 
-## Koot.js >= 15
+---
 
-1. 安装依赖
+1. 安装依赖，请根据项目中 _Koot.js_ 的版本选择命令
 
 ```bash
+# koot >= 15
 > yarn add -D tailwindcss
+# koot < 15
+> yarn add -D tailwindcss@npm:@tailwindcss/postcss7-compat @tailwindcss/postcss7-compat
 ```
 
 2. 修改 _PostCSS_ 配置文件 (`/postcss.config.js`)，在 `plugins` 下添加 `tailwindcss: {},`，完整结构如下
@@ -55,7 +58,3 @@ module.exports = {
 6. 根据项目需求修改 _Tailwind CSS_ 配置文件 (`/tailwind.config.js`)，请查阅[官方配置文档](https://tailwindcss.com/docs/configuration)
 
 完成！
-
-## Koot.js < 15
-
-_待编写_
