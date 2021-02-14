@@ -23,7 +23,7 @@ module.exports = {
 }
 ```
 
-3. 运行如下命令，按指引进行操作
+3. 运行如下命令
 
 ```bash
 > npx tailwindcss init
