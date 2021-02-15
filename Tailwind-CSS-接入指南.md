@@ -5,9 +5,10 @@
 1. 安装依赖，请根据项目中 _Koot.js_ 的版本选择命令
 
 ```bash
-# koot >= 15
+# koot >= 0.15
 > yarn add -D tailwindcss
-# koot < 15
+
+# koot < 0.15
 > yarn add -D tailwindcss@npm:@tailwindcss/postcss7-compat @tailwindcss/postcss7-compat
 ```
 
