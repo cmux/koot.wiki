@@ -58,3 +58,9 @@ module.exports = {
 6. 根据项目需求修改 _Tailwind CSS_ 配置文件 (`/tailwind.config.js`)，请查阅[官方配置文档](https://tailwindcss.com/docs/configuration)
 
 完成！
+
+---
+
+**效果图***
+
+![Koot.js 项目接入 Tailwind CSS 效果图](https://user-images.githubusercontent.com/1946774/107924438-e069fd80-6fad-11eb-8e30-0b450b72a43e.png)
