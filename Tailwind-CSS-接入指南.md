@@ -61,6 +61,6 @@ module.exports = {
 
 ---
 
-**效果图***
+**效果图**
 
 ![Koot.js 项目接入 Tailwind CSS 效果图](https://user-images.githubusercontent.com/1946774/107924438-e069fd80-6fad-11eb-8e30-0b450b72a43e.png)
