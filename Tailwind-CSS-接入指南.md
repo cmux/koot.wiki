@@ -20,12 +20,11 @@ module.exports = {
     plugins: {
         tailwindcss: {},
         autoprefixer: {},
-        cssnano: {
-            // ...
-        },
     }
 }
 ```
+
+另外我们建议移除 `cssnano`
 
 3. 运行如下命令
 
