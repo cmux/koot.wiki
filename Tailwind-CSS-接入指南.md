@@ -51,11 +51,23 @@ module.exports = {
         './src/**/*.html',
         './src/**/*.ejs',
     ],
+    /** 使用 Just-in-Time 模式，大幅提升开发模式效率 */
+    mode: 'jit',
     // ...
 }
 ```
 
 6. 根据项目需求修改 _Tailwind CSS_ 配置文件 (`/tailwind.config.js`)，请查阅[官方配置文档](https://tailwindcss.com/docs/configuration)
+
+7. 如果使用 _VS Code_ 开发，同时安装了官方的开发插件，修改项目 _VS Code_ 配置 (`/.vscode/settings.json`)，添加 `rootFontSize`
+
+```json
+{
+    // ...
+    "tailwindCSS.rootFontSize": 20
+    // ...
+}
+```
 
 完成！
 
