@@ -63,9 +63,7 @@ module.exports = {
 
 ```json
 {
-    // ...
     "tailwindCSS.rootFontSize": 20
-    // ...
 }
 ```
 
