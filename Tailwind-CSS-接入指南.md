@@ -45,14 +45,11 @@ import "tailwindcss/tailwind.css";
 // tailwind.config.js
 module.exports = {
     // ...
-    purge: [
-        './src/**/*.jsx',
-        './src/**/*.tsx',
-        './src/**/*.html',
-        './src/**/*.ejs',
+    content: [
+        './src/components/**/*.{jsx,tsx,html,ejs,css,less,scss,sass}',
+        './src/views/**/*.{jsx,tsx,html,ejs,css,less,scss,sass}',
+        './src/index.{ejs,html}',
     ],
-    /** 使用 Just-in-Time 模式，大幅提升开发模式效率 */
-    mode: 'jit',
     // ...
 }
 ```
